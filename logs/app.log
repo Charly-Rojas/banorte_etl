@@ -1,0 +1,697 @@
+2025-10-23 19:22:49,366 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:22:49,366 INFO     src.banorte_etl.transform :: Header detectado en línea 62 (1-based)
+2025-10-23 19:28:59,656 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:28:59,656 INFO     src.banorte_etl.transform :: Header detectado en línea 62 (1-based)
+2025-10-23 19:29:36,535 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:29:36,536 INFO     src.banorte_etl.transform :: Header detectado en línea 62 (1-based)
+2025-10-23 19:41:17,659 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:41:17,674 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 19:45:17,385 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:45:17,407 INFO     src.banorte_etl.transform :: Eliminadas las últimas 4 filas (notas de fuente del INEGI).
+2025-10-23 19:45:17,407 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 19:45:17,466 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 19:45:17,466 INFO     root :: Paso de carga a DB omitido (--skip-load).
+2025-10-23 19:47:44,133 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:47:44,154 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 19:47:44,154 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 19:47:44,217 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 19:47:44,217 INFO     root :: Paso de carga a DB omitido (--skip-load).
+2025-10-23 19:55:58,987 INFO     banorte_etl.transform :: Leyendo CSV crudo: data/processed/ca66_2018a_clean.csv
+2025-10-23 19:55:58,994 INFO     banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 19:56:43,882 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 19:56:43,898 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 19:56:43,898 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 19:56:43,960 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 19:56:43,961 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 19:56:44,076 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:14:22,710 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:14:22,724 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:14:22,724 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:14:22,786 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:14:22,786 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:14:22,815 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:16:02,766 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:16:02,783 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:16:02,783 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:16:02,850 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:16:02,850 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:16:02,878 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:22:47,764 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:22:47,778 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:22:47,778 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:22:47,843 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:22:47,844 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:22:47,873 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:23:14,284 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:23:14,299 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:23:14,299 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:23:14,300 WARNING  src.banorte_etl.transform :: No existe ../config/column_map.csv. Se generará automáticamente.
+2025-10-23 20:23:35,481 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:23:35,495 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:23:35,495 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:23:35,558 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:23:35,558 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:23:35,594 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:26:34,273 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:26:34,287 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:26:34,287 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:26:34,291 INFO     src.banorte_etl.transform :: {'822131': 'to_fill_822131', '822132': 'to_fill_822132', '822141': 'to_fill_822141', '822143': 'to_fill_822143', '822156': 'to_fill_822156', '822157': 'to_fill_822157', '822159': 'to_fill_822159', '822160': 'to_fill_822160', '822161': 'to_fill_822161', '822241': 'to_fill_822241', '822244': 'to_fill_822244', '822245': 'to_fill_822245', '822246': 'to_fill_822246', '822247': 'to_fill_822247', '822248': 'to_fill_822248', '822249': 'to_fill_822249', '822253': 'to_fill_822253', '822254': 'to_fill_822254', '822281': 'to_fill_822281', '822284': 'to_fill_822284', '822285': 'to_fill_822285', '822302': 'to_fill_822302', '822303': 'to_fill_822303', '822304': 'to_fill_822304', '822308': 'to_fill_822308', '822313': 'to_fill_822313', '822314': 'to_fill_822314', '822315': 'to_fill_822315', '822316': 'to_fill_822316', '822317': 'to_fill_822317', '822318': 'to_fill_822318', '822319': 'to_fill_822319', '822320': 'to_fill_822320', '822332': 'to_fill_822332', '822333': 'to_fill_822333', '822335': 'to_fill_822335', '822336': 'to_fill_822336', '822337': 'to_fill_822337', '822338': 'to_fill_822338', '822339': 'to_fill_822339', '822340': 'to_fill_822340', '822341': 'to_fill_822341', '822342': 'to_fill_822342', '822343': 'to_fill_822343', '822344': 'to_fill_822344', '822360': 'to_fill_822360', '822361': 'to_fill_822361', '822366': 'to_fill_822366', '822369': 'to_fill_822369'}
+2025-10-23 20:26:34,348 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:26:34,348 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:26:34,376 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:28:28,756 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:28:28,775 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:28:28,775 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822131
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822132
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822141
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822143
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822156
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822157
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822159
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822160
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822161
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822241
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822244
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822245
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822246
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822247
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822248
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822249
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822253
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822254
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822281
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822284
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822285
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822302
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822303
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822304
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822308
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822313
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822314
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822315
+2025-10-23 20:28:28,779 INFO     src.banorte_etl.transform :: to_fill_822316
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822317
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822318
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822319
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822320
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822332
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822333
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822335
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822336
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822337
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822338
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822339
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822340
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822341
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822342
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822343
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822344
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822360
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822361
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822366
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: to_fill_822369
+2025-10-23 20:28:28,780 INFO     src.banorte_etl.transform :: unnamed_51
+2025-10-23 20:28:28,838 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:28:28,838 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:28:28,867 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:32:50,187 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:32:50,202 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:32:50,203 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:32:50,206 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:32:50,206 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:32:50,206 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:32:50,206 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:32:50,207 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:32:50,208 INFO     src.banorte_etl.transform :: unnamed_51
+2025-10-23 20:32:50,262 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:32:50,263 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:32:50,298 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:34:38,422 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:34:38,436 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:34:38,436 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:34:38,440 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:34:38,441 INFO     src.banorte_etl.transform :: unnamed_51
+2025-10-23 20:34:38,442 INFO     src.banorte_etl.transform ::            Fecha  822131   822132   822141   822143   822156   822157   822159   822160   822161   822241   822244   ...  822338   822339   822340   822341   822342   822343   822344   822360   822361   822366   822369  unnamed_51
+0    1Q Ene 1988      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E  ...      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E        NaN
+1    2Q Ene 1988      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E  ...      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E        NaN
+2    1Q Feb 1988      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E  ...      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E        NaN
+3    2Q Feb 1988      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E  ...      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E        NaN
+4    1Q Mar 1988      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E  ...      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E      N/E        NaN
+..           ...      ...      ...      ...      ...      ...      ...      ...      ...      ...      ...      ...  ...      ...      ...      ...      ...      ...      ...      ...      ...      ...      ...      ...        ...
+902  1Q Ago 2025  145.109  148.952  123.553  121.855    100.6   89.149  142.581  138.686  137.613  139.771   140.32  ...  113.208  150.776  129.666  117.539  134.871  116.604  119.326  169.266  157.713  146.084  135.823        NaN
+903  2Q Ago 2025  145.243  148.977  123.654  121.961    100.6   89.149  143.034  138.686  137.801  139.835  140.327  ...   113.81  150.859  129.666  117.691  131.792  116.604  119.374  169.844   158.02  146.251    135.8        NaN
+904  1Q Sep 2025   145.44  148.998  123.799  122.099    100.6   89.149  143.437   138.71  138.154  139.961  140.651  ...  114.464  151.343  129.696  117.752  138.244  116.863  119.385  170.186  158.192  123.862  136.531        NaN
+905  2Q Sep 2025  145.538  149.458   123.95  122.241    100.6   89.149  143.566  140.095  138.351  140.025  140.882  ...  114.564  151.345  129.696  118.047  144.798  117.304  119.338  170.518  158.649  123.523  136.662        NaN
+906  1Q Oct 2025  145.937   149.48  124.128  122.407    100.6   89.149  143.986  140.149  138.529  140.214  141.106  ...  114.414  151.292  129.812   118.26   143.07  117.447  119.766  170.921  159.002  130.932  136.495        NaN
+
+[907 rows x 51 columns]
+2025-10-23 20:34:38,548 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:34:38,549 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:34:38,586 INFO     src.banorte_etl.load :: Añadiendo columna faltante:  822131  DOUBLE PRECISION
+2025-10-23 20:39:10,401 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:39:10,415 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:39:10,415 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:39:10,419 INFO     src.banorte_etl.transform :: Encabezados normalizados: ['Fecha', '822131', '822132', '822141', '822143', '822156', '822157', '822159', '822160', '822161', '822241', '822244', '822245', '822246', '822247', '822248', '822249', '822253', '822254', '822281', '822284', '822285', '822302', '822303', '822304', '822308', '822313', '822314', '822315', '822316', '822317', '822318', '822319', '822320', '822332', '822333', '822335', '822336', '822337', '822338', '822339', '822340', '822341', '822342', '822343', '822344', '822360', '822361', '822366', '822369', 'Unnamed: 51']
+2025-10-23 20:39:10,419 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:39:10,420 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:39:10,421 INFO     src.banorte_etl.transform :: unnamed_51
+2025-10-23 20:39:10,422 INFO     src.banorte_etl.transform ::            Fecha servicio_de_lavanderia servicio_de_tintoreria renta_de_vivienda vivienda_propia  ... loncherias_fondas_torterias_y_taquerias restaurantes_y_similares servicios_profesionales servicios_funerarios unnamed_51
+0    1Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+1    2Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+2    1Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+3    2Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+4    1Q Mar 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+..           ...                    ...                    ...               ...             ...  ...                                     ...                      ...                     ...                  ...        ...
+902  1Q Ago 2025                145.109                148.952           123.553         121.855  ...                                 169.266                  157.713                 146.084              135.823        NaN
+903  2Q Ago 2025                145.243                148.977           123.654         121.961  ...                                 169.844                   158.02                 146.251                135.8        NaN
+904  1Q Sep 2025                 145.44                148.998           123.799         122.099  ...                                 170.186                  158.192                 123.862              136.531        NaN
+905  2Q Sep 2025                145.538                149.458            123.95         122.241  ...                                 170.518                  158.649                 123.523              136.662        NaN
+906  1Q Oct 2025                145.937                 149.48           124.128         122.407  ...                                 170.921                  159.002                 130.932              136.495        NaN
+
+[907 rows x 51 columns]
+2025-10-23 20:39:10,533 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:39:10,534 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:39:10,561 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_lavanderia DOUBLE PRECISION
+2025-10-23 20:39:10,575 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_tintoreria DOUBLE PRECISION
+2025-10-23 20:39:10,576 INFO     src.banorte_etl.load :: Añadiendo columna faltante: renta_de_vivienda DOUBLE PRECISION
+2025-10-23 20:39:10,578 INFO     src.banorte_etl.load :: Añadiendo columna faltante: vivienda_propia DOUBLE PRECISION
+2025-10-23 20:39:10,579 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_de_telefonia_fija DOUBLE PRECISION
+2025-10-23 20:39:10,581 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_telefonia_movil DOUBLE PRECISION
+2025-10-23 20:39:10,582 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda DOUBLE PRECISION
+2025-10-23 20:39:10,584 INFO     src.banorte_etl.load :: Añadiendo columna faltante: otros_servicios_relacionados_con_la_vivienda DOUBLE PRECISION
+2025-10-23 20:39:10,585 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_domestico DOUBLE PRECISION
+2025-10-23 20:39:10,587 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_medica DOUBLE PRECISION
+2025-10-23 20:39:10,588 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_y_protesis_dental DOUBLE PRECISION
+2025-10-23 20:39:10,589 INFO     src.banorte_etl.load :: Añadiendo columna faltante: atencion_medica_durante_el_parto DOUBLE PRECISION
+2025-10-23 20:39:10,591 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_general DOUBLE PRECISION
+2025-10-23 20:39:10,593 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_parto DOUBLE PRECISION
+2025-10-23 20:39:10,594 INFO     src.banorte_etl.load :: Añadiendo columna faltante: operacion_quirurgica DOUBLE PRECISION
+2025-10-23 20:39:10,595 INFO     src.banorte_etl.load :: Añadiendo columna faltante: analisis_clinicos DOUBLE PRECISION
+2025-10-23 20:39:10,597 INFO     src.banorte_etl.load :: Añadiendo columna faltante: corte_de_cabello DOUBLE PRECISION
+2025-10-23 20:39:10,598 INFO     src.banorte_etl.load :: Añadiendo columna faltante: sala_de_belleza_y_masajes DOUBLE PRECISION
+2025-10-23 20:39:10,599 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_escolar DOUBLE PRECISION
+2025-10-23 20:39:10,601 INFO     src.banorte_etl.load :: Añadiendo columna faltante: autobus_foraneo DOUBLE PRECISION
+2025-10-23 20:39:10,602 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_aereo DOUBLE PRECISION
+2025-10-23 20:39:10,603 INFO     src.banorte_etl.load :: Añadiendo columna faltante: lavado_y_engrasado_de_automovil DOUBLE PRECISION
+2025-10-23 20:39:10,604 INFO     src.banorte_etl.load :: Añadiendo columna faltante: mantenimiento_de_automovil DOUBLE PRECISION
+2025-10-23 20:39:10,606 INFO     src.banorte_etl.load :: Añadiendo columna faltante: reparacion_de_automovil DOUBLE PRECISION
+2025-10-23 20:39:10,607 INFO     src.banorte_etl.load :: Añadiendo columna faltante: seguro_de_automovil DOUBLE PRECISION
+2025-10-23 20:39:10,608 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preescolar DOUBLE PRECISION
+2025-10-23 20:39:10,610 INFO     src.banorte_etl.load :: Añadiendo columna faltante: primaria DOUBLE PRECISION
+2025-10-23 20:39:10,611 INFO     src.banorte_etl.load :: Añadiendo columna faltante: secundaria DOUBLE PRECISION
+2025-10-23 20:39:10,612 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preparatoria DOUBLE PRECISION
+2025-10-23 20:39:10,614 INFO     src.banorte_etl.load :: Añadiendo columna faltante: universidad DOUBLE PRECISION
+2025-10-23 20:39:10,615 INFO     src.banorte_etl.load :: Añadiendo columna faltante: carrera_corta DOUBLE PRECISION
+2025-10-23 20:39:10,616 INFO     src.banorte_etl.load :: Añadiendo columna faltante: ensenanza_adicional DOUBLE PRECISION
+2025-10-23 20:39:10,635 INFO     src.banorte_etl.load :: Añadiendo columna faltante: guarderias_y_estancias_infantiles DOUBLE PRECISION
+2025-10-23 20:39:10,637 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_turisticos_en_paquete DOUBLE PRECISION
+2025-10-23 20:39:10,639 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hoteles DOUBLE PRECISION
+2025-10-23 20:39:10,642 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_internet DOUBLE PRECISION
+2025-10-23 20:39:10,644 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_de_internet_telefonia_y_television_de_paga DOUBLE PRECISION
+2025-10-23 20:39:10,646 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_television_de_paga DOUBLE PRECISION
+2025-10-23 20:39:10,647 INFO     src.banorte_etl.load :: Añadiendo columna faltante: streaming_de_peliculas_y_musica DOUBLE PRECISION
+2025-10-23 20:39:10,649 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_mascotas DOUBLE PRECISION
+2025-10-23 20:39:10,650 INFO     src.banorte_etl.load :: Añadiendo columna faltante: club_deportivo DOUBLE PRECISION
+2025-10-23 20:39:10,651 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_recreativos_y_centros_nocturnos DOUBLE PRECISION
+2025-10-23 20:39:10,653 INFO     src.banorte_etl.load :: Añadiendo columna faltante: cine DOUBLE PRECISION
+2025-10-23 20:39:10,654 INFO     src.banorte_etl.load :: Añadiendo columna faltante: museos_y_sitios_culturales DOUBLE PRECISION
+2025-10-23 20:39:10,656 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_para_fiesta DOUBLE PRECISION
+2025-10-23 20:39:10,657 INFO     src.banorte_etl.load :: Añadiendo columna faltante: loncherias_fondas_torterias_y_taquerias DOUBLE PRECISION
+2025-10-23 20:39:10,659 INFO     src.banorte_etl.load :: Añadiendo columna faltante: restaurantes_y_similares DOUBLE PRECISION
+2025-10-23 20:39:10,660 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_profesionales DOUBLE PRECISION
+2025-10-23 20:39:10,661 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_funerarios DOUBLE PRECISION
+2025-10-23 20:39:10,662 INFO     src.banorte_etl.load :: Añadiendo columna faltante: unnamed_51 DOUBLE PRECISION
+2025-10-23 20:39:10,853 INFO     root :: Upsert completado. Filas procesadas: 907.
+2025-10-23 20:40:50,260 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:40:50,275 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:40:50,276 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: Encabezados normalizados: ['Fecha', '822131', '822132', '822141', '822143', '822156', '822157', '822159', '822160', '822161', '822241', '822244', '822245', '822246', '822247', '822248', '822249', '822253', '822254', '822281', '822284', '822285', '822302', '822303', '822304', '822308', '822313', '822314', '822315', '822316', '822317', '822318', '822319', '822320', '822332', '822333', '822335', '822336', '822337', '822338', '822339', '822340', '822341', '822342', '822343', '822344', '822360', '822361', '822366', '822369', 'Unnamed: 51']
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:40:50,280 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:40:50,281 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform :: unnamed_51
+2025-10-23 20:40:50,282 INFO     src.banorte_etl.transform ::            Fecha servicio_de_lavanderia servicio_de_tintoreria renta_de_vivienda vivienda_propia  ... loncherias_fondas_torterias_y_taquerias restaurantes_y_similares servicios_profesionales servicios_funerarios unnamed_51
+0    1Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+1    2Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+2    1Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+3    2Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+4    1Q Mar 1988                    N/E                    N/E               N/E             N/E  ...                                     N/E                      N/E                     N/E                  N/E        NaN
+..           ...                    ...                    ...               ...             ...  ...                                     ...                      ...                     ...                  ...        ...
+902  1Q Ago 2025                145.109                148.952           123.553         121.855  ...                                 169.266                  157.713                 146.084              135.823        NaN
+903  2Q Ago 2025                145.243                148.977           123.654         121.961  ...                                 169.844                   158.02                 146.251                135.8        NaN
+904  1Q Sep 2025                 145.44                148.998           123.799         122.099  ...                                 170.186                  158.192                 123.862              136.531        NaN
+905  2Q Sep 2025                145.538                149.458            123.95         122.241  ...                                 170.518                  158.649                 123.523              136.662        NaN
+906  1Q Oct 2025                145.937                 149.48           124.128         122.407  ...                                 170.921                  159.002                 130.932              136.495        NaN
+
+[907 rows x 51 columns]
+2025-10-23 20:40:50,396 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:40:50,397 INFO     root :: Paso de carga a DB omitido (--skip-load).
+2025-10-23 20:43:03,250 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:43:03,270 INFO     src.banorte_etl.transform :: Columnas vacías o sin nombre eliminadas.
+2025-10-23 20:43:03,271 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:43:03,271 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:43:03,275 INFO     src.banorte_etl.transform :: Encabezados normalizados: ['Fecha', '822131', '822132', '822141', '822143', '822156', '822157', '822159', '822160', '822161', '822241', '822244', '822245', '822246', '822247', '822248', '822249', '822253', '822254', '822281', '822284', '822285', '822302', '822303', '822304', '822308', '822313', '822314', '822315', '822316', '822317', '822318', '822319', '822320', '822332', '822333', '822335', '822336', '822337', '822338', '822339', '822340', '822341', '822342', '822343', '822344', '822360', '822361', '822366', '822369']
+2025-10-23 20:43:03,275 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:43:03,275 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:43:03,275 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:43:03,275 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:43:03,276 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:43:03,277 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:43:03,278 INFO     src.banorte_etl.transform ::            Fecha servicio_de_lavanderia servicio_de_tintoreria renta_de_vivienda vivienda_propia  ... paquetes_para_fiesta loncherias_fondas_torterias_y_taquerias restaurantes_y_similares servicios_profesionales servicios_funerarios
+0    1Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+1    2Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+2    1Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+3    2Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+4    1Q Mar 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+..           ...                    ...                    ...               ...             ...  ...                  ...                                     ...                      ...                     ...                  ...
+902  1Q Ago 2025                145.109                148.952           123.553         121.855  ...              119.326                                 169.266                  157.713                 146.084              135.823
+903  2Q Ago 2025                145.243                148.977           123.654         121.961  ...              119.374                                 169.844                   158.02                 146.251                135.8
+904  1Q Sep 2025                 145.44                148.998           123.799         122.099  ...              119.385                                 170.186                  158.192                 123.862              136.531
+905  2Q Sep 2025                145.538                149.458            123.95         122.241  ...              119.338                                 170.518                  158.649                 123.523              136.662
+906  1Q Oct 2025                145.937                 149.48           124.128         122.407  ...              119.766                                 170.921                  159.002                 130.932              136.495
+
+[907 rows x 50 columns]
+2025-10-23 20:43:03,394 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:43:03,394 INFO     root :: Paso de carga a DB omitido (--skip-load).
+2025-10-23 20:46:12,088 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:46:12,107 INFO     src.banorte_etl.transform :: Columnas vacías o sin nombre eliminadas.
+2025-10-23 20:46:12,108 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:46:12,108 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: Encabezados normalizados: ['Fecha', '822131', '822132', '822141', '822143', '822156', '822157', '822159', '822160', '822161', '822241', '822244', '822245', '822246', '822247', '822248', '822249', '822253', '822254', '822281', '822284', '822285', '822302', '822303', '822304', '822308', '822313', '822314', '822315', '822316', '822317', '822318', '822319', '822320', '822332', '822333', '822335', '822336', '822337', '822338', '822339', '822340', '822341', '822342', '822343', '822344', '822360', '822361', '822366', '822369']
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: servicio_de_lavanderia
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: servicio_de_tintoreria
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: renta_de_vivienda
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: vivienda_propia
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: servicios_de_telefonia_fija
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: servicio_de_telefonia_movil
+2025-10-23 20:46:12,112 INFO     src.banorte_etl.transform :: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: otros_servicios_relacionados_con_la_vivienda
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: servicio_domestico
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: consulta_medica
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: consulta_y_protesis_dental
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: atencion_medica_durante_el_parto
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: hospitalizacion_general
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: hospitalizacion_parto
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: operacion_quirurgica
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: analisis_clinicos
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: corte_de_cabello
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: sala_de_belleza_y_masajes
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: transporte_escolar
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: autobus_foraneo
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: transporte_aereo
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: lavado_y_engrasado_de_automovil
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: mantenimiento_de_automovil
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: reparacion_de_automovil
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: seguro_de_automovil
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: preescolar
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: primaria
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: secundaria
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: preparatoria
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: universidad
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: carrera_corta
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: ensenanza_adicional
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: guarderias_y_estancias_infantiles
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: servicios_turisticos_en_paquete
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: hoteles
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: servicio_de_internet
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: paquetes_de_internet_telefonia_y_television_de_paga
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: servicio_de_television_de_paga
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: streaming_de_peliculas_y_musica
+2025-10-23 20:46:12,113 INFO     src.banorte_etl.transform :: servicios_para_mascotas
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: club_deportivo
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: servicios_recreativos_y_centros_nocturnos
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: cine
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: museos_y_sitios_culturales
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: paquetes_para_fiesta
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: loncherias_fondas_torterias_y_taquerias
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: restaurantes_y_similares
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: servicios_profesionales
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform :: servicios_funerarios
+2025-10-23 20:46:12,114 INFO     src.banorte_etl.transform ::            Fecha servicio_de_lavanderia servicio_de_tintoreria renta_de_vivienda vivienda_propia  ... paquetes_para_fiesta loncherias_fondas_torterias_y_taquerias restaurantes_y_similares servicios_profesionales servicios_funerarios
+0    1Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+1    2Q Ene 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+2    1Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+3    2Q Feb 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+4    1Q Mar 1988                    N/E                    N/E               N/E             N/E  ...                  N/E                                     N/E                      N/E                     N/E                  N/E
+..           ...                    ...                    ...               ...             ...  ...                  ...                                     ...                      ...                     ...                  ...
+902  1Q Ago 2025                145.109                148.952           123.553         121.855  ...              119.326                                 169.266                  157.713                 146.084              135.823
+903  2Q Ago 2025                145.243                148.977           123.654         121.961  ...              119.374                                 169.844                   158.02                 146.251                135.8
+904  1Q Sep 2025                 145.44                148.998           123.799         122.099  ...              119.385                                 170.186                  158.192                 123.862              136.531
+905  2Q Sep 2025                145.538                149.458            123.95         122.241  ...              119.338                                 170.518                  158.649                 123.523              136.662
+906  1Q Oct 2025                145.937                 149.48           124.128         122.407  ...              119.766                                 170.921                  159.002                 130.932              136.495
+
+[907 rows x 50 columns]
+2025-10-23 20:46:12,222 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:46:12,222 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:46:12,252 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_lavanderia DOUBLE PRECISION
+2025-10-23 20:46:12,254 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_tintoreria DOUBLE PRECISION
+2025-10-23 20:46:12,256 INFO     src.banorte_etl.load :: Añadiendo columna faltante: renta_de_vivienda DOUBLE PRECISION
+2025-10-23 20:46:12,257 INFO     src.banorte_etl.load :: Añadiendo columna faltante: vivienda_propia DOUBLE PRECISION
+2025-10-23 20:46:12,259 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_de_telefonia_fija DOUBLE PRECISION
+2025-10-23 20:46:12,260 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_telefonia_movil DOUBLE PRECISION
+2025-10-23 20:46:12,262 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda DOUBLE PRECISION
+2025-10-23 20:46:12,263 INFO     src.banorte_etl.load :: Añadiendo columna faltante: otros_servicios_relacionados_con_la_vivienda DOUBLE PRECISION
+2025-10-23 20:46:12,265 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_domestico DOUBLE PRECISION
+2025-10-23 20:46:12,267 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_medica DOUBLE PRECISION
+2025-10-23 20:46:12,268 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_y_protesis_dental DOUBLE PRECISION
+2025-10-23 20:46:12,270 INFO     src.banorte_etl.load :: Añadiendo columna faltante: atencion_medica_durante_el_parto DOUBLE PRECISION
+2025-10-23 20:46:12,271 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_general DOUBLE PRECISION
+2025-10-23 20:46:12,273 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_parto DOUBLE PRECISION
+2025-10-23 20:46:12,274 INFO     src.banorte_etl.load :: Añadiendo columna faltante: operacion_quirurgica DOUBLE PRECISION
+2025-10-23 20:46:12,276 INFO     src.banorte_etl.load :: Añadiendo columna faltante: analisis_clinicos DOUBLE PRECISION
+2025-10-23 20:46:12,277 INFO     src.banorte_etl.load :: Añadiendo columna faltante: corte_de_cabello DOUBLE PRECISION
+2025-10-23 20:46:12,279 INFO     src.banorte_etl.load :: Añadiendo columna faltante: sala_de_belleza_y_masajes DOUBLE PRECISION
+2025-10-23 20:46:12,280 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_escolar DOUBLE PRECISION
+2025-10-23 20:46:12,282 INFO     src.banorte_etl.load :: Añadiendo columna faltante: autobus_foraneo DOUBLE PRECISION
+2025-10-23 20:46:12,283 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_aereo DOUBLE PRECISION
+2025-10-23 20:46:12,285 INFO     src.banorte_etl.load :: Añadiendo columna faltante: lavado_y_engrasado_de_automovil DOUBLE PRECISION
+2025-10-23 20:46:12,286 INFO     src.banorte_etl.load :: Añadiendo columna faltante: mantenimiento_de_automovil DOUBLE PRECISION
+2025-10-23 20:46:12,287 INFO     src.banorte_etl.load :: Añadiendo columna faltante: reparacion_de_automovil DOUBLE PRECISION
+2025-10-23 20:46:12,289 INFO     src.banorte_etl.load :: Añadiendo columna faltante: seguro_de_automovil DOUBLE PRECISION
+2025-10-23 20:46:12,290 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preescolar DOUBLE PRECISION
+2025-10-23 20:46:12,292 INFO     src.banorte_etl.load :: Añadiendo columna faltante: primaria DOUBLE PRECISION
+2025-10-23 20:46:12,293 INFO     src.banorte_etl.load :: Añadiendo columna faltante: secundaria DOUBLE PRECISION
+2025-10-23 20:46:12,294 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preparatoria DOUBLE PRECISION
+2025-10-23 20:46:12,296 INFO     src.banorte_etl.load :: Añadiendo columna faltante: universidad DOUBLE PRECISION
+2025-10-23 20:46:12,336 INFO     src.banorte_etl.load :: Añadiendo columna faltante: carrera_corta DOUBLE PRECISION
+2025-10-23 20:46:12,341 INFO     src.banorte_etl.load :: Añadiendo columna faltante: ensenanza_adicional DOUBLE PRECISION
+2025-10-23 20:46:12,344 INFO     src.banorte_etl.load :: Añadiendo columna faltante: guarderias_y_estancias_infantiles DOUBLE PRECISION
+2025-10-23 20:46:12,346 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_turisticos_en_paquete DOUBLE PRECISION
+2025-10-23 20:46:12,348 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hoteles DOUBLE PRECISION
+2025-10-23 20:46:12,350 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_internet DOUBLE PRECISION
+2025-10-23 20:46:12,352 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_de_internet_telefonia_y_television_de_paga DOUBLE PRECISION
+2025-10-23 20:46:12,353 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_television_de_paga DOUBLE PRECISION
+2025-10-23 20:46:12,354 INFO     src.banorte_etl.load :: Añadiendo columna faltante: streaming_de_peliculas_y_musica DOUBLE PRECISION
+2025-10-23 20:46:12,356 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_mascotas DOUBLE PRECISION
+2025-10-23 20:46:12,357 INFO     src.banorte_etl.load :: Añadiendo columna faltante: club_deportivo DOUBLE PRECISION
+2025-10-23 20:46:12,359 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_recreativos_y_centros_nocturnos DOUBLE PRECISION
+2025-10-23 20:46:12,360 INFO     src.banorte_etl.load :: Añadiendo columna faltante: cine DOUBLE PRECISION
+2025-10-23 20:46:12,361 INFO     src.banorte_etl.load :: Añadiendo columna faltante: museos_y_sitios_culturales DOUBLE PRECISION
+2025-10-23 20:46:12,363 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_para_fiesta DOUBLE PRECISION
+2025-10-23 20:46:12,364 INFO     src.banorte_etl.load :: Añadiendo columna faltante: loncherias_fondas_torterias_y_taquerias DOUBLE PRECISION
+2025-10-23 20:46:12,366 INFO     src.banorte_etl.load :: Añadiendo columna faltante: restaurantes_y_similares DOUBLE PRECISION
+2025-10-23 20:46:12,367 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_profesionales DOUBLE PRECISION
+2025-10-23 20:46:12,369 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_funerarios DOUBLE PRECISION
+2025-10-23 20:46:12,555 INFO     root :: Upsert completado. Filas procesadas: 907.
+2025-10-23 20:47:11,816 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:47:11,835 INFO     src.banorte_etl.transform :: Columnas vacías o sin nombre eliminadas.
+2025-10-23 20:47:11,836 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:47:11,836 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:47:11,840 INFO     src.banorte_etl.transform :: Encabezados normalizados: ['Fecha', '822131', '822132', '822141', '822143', '822156', '822157', '822159', '822160', '822161', '822241', '822244', '822245', '822246', '822247', '822248', '822249', '822253', '822254', '822281', '822284', '822285', '822302', '822303', '822304', '822308', '822313', '822314', '822315', '822316', '822317', '822318', '822319', '822320', '822332', '822333', '822335', '822336', '822337', '822338', '822339', '822340', '822341', '822342', '822343', '822344', '822360', '822361', '822366', '822369']
+2025-10-23 20:47:11,904 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:47:11,904 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:47:12,249 INFO     root :: Upsert completado. Filas procesadas: 907.
+2025-10-23 20:47:45,775 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/raw/ca66_2018a.csv
+2025-10-23 20:47:45,795 INFO     src.banorte_etl.transform :: Columnas vacías o sin nombre eliminadas.
+2025-10-23 20:47:45,795 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:47:45,796 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:47:45,800 INFO     src.banorte_etl.transform :: Encabezados normalizados
+2025-10-23 20:47:45,856 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:47:45,856 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:47:46,167 INFO     root :: Upsert completado. Filas procesadas: 907.
+2025-10-23 20:59:22,213 INFO     src.banorte_etl.transform :: Leyendo CSV crudo: data/ca66_2018a.csv
+2025-10-23 20:59:22,235 INFO     src.banorte_etl.transform :: Columnas vacías o sin nombre eliminadas.
+2025-10-23 20:59:22,235 INFO     src.banorte_etl.transform :: Eliminadas las últimas 3 filas (notas de fuente del INEGI).
+2025-10-23 20:59:22,235 INFO     src.banorte_etl.transform :: Eliminando columna de 'Servicios en General' con código 821897
+2025-10-23 20:59:22,239 INFO     src.banorte_etl.transform :: Encabezados normalizados
+2025-10-23 20:59:22,295 INFO     src.banorte_etl.transform :: Archivo limpio escrito en: data/processed/ca66_2018a_clean.csv
+2025-10-23 20:59:22,296 INFO     root :: Conectando a PostgreSQL con DSN: postgresql:///banorte
+2025-10-23 20:59:22,334 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_lavanderia DOUBLE PRECISION
+2025-10-23 20:59:22,336 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_tintoreria DOUBLE PRECISION
+2025-10-23 20:59:22,338 INFO     src.banorte_etl.load :: Añadiendo columna faltante: renta_de_vivienda DOUBLE PRECISION
+2025-10-23 20:59:22,339 INFO     src.banorte_etl.load :: Añadiendo columna faltante: vivienda_propia DOUBLE PRECISION
+2025-10-23 20:59:22,340 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_de_telefonia_fija DOUBLE PRECISION
+2025-10-23 20:59:22,342 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_telefonia_movil DOUBLE PRECISION
+2025-10-23 20:59:22,343 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_el_mantenimiento_reparacion_y_seguridad_de_la_vivienda DOUBLE PRECISION
+2025-10-23 20:59:22,345 INFO     src.banorte_etl.load :: Añadiendo columna faltante: otros_servicios_relacionados_con_la_vivienda DOUBLE PRECISION
+2025-10-23 20:59:22,347 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_domestico DOUBLE PRECISION
+2025-10-23 20:59:22,348 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_medica DOUBLE PRECISION
+2025-10-23 20:59:22,350 INFO     src.banorte_etl.load :: Añadiendo columna faltante: consulta_y_protesis_dental DOUBLE PRECISION
+2025-10-23 20:59:22,352 INFO     src.banorte_etl.load :: Añadiendo columna faltante: atencion_medica_durante_el_parto DOUBLE PRECISION
+2025-10-23 20:59:22,353 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_general DOUBLE PRECISION
+2025-10-23 20:59:22,355 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hospitalizacion_parto DOUBLE PRECISION
+2025-10-23 20:59:22,356 INFO     src.banorte_etl.load :: Añadiendo columna faltante: operacion_quirurgica DOUBLE PRECISION
+2025-10-23 20:59:22,358 INFO     src.banorte_etl.load :: Añadiendo columna faltante: analisis_clinicos DOUBLE PRECISION
+2025-10-23 20:59:22,359 INFO     src.banorte_etl.load :: Añadiendo columna faltante: corte_de_cabello DOUBLE PRECISION
+2025-10-23 20:59:22,360 INFO     src.banorte_etl.load :: Añadiendo columna faltante: sala_de_belleza_y_masajes DOUBLE PRECISION
+2025-10-23 20:59:22,362 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_escolar DOUBLE PRECISION
+2025-10-23 20:59:22,363 INFO     src.banorte_etl.load :: Añadiendo columna faltante: autobus_foraneo DOUBLE PRECISION
+2025-10-23 20:59:22,364 INFO     src.banorte_etl.load :: Añadiendo columna faltante: transporte_aereo DOUBLE PRECISION
+2025-10-23 20:59:22,366 INFO     src.banorte_etl.load :: Añadiendo columna faltante: lavado_y_engrasado_de_automovil DOUBLE PRECISION
+2025-10-23 20:59:22,367 INFO     src.banorte_etl.load :: Añadiendo columna faltante: mantenimiento_de_automovil DOUBLE PRECISION
+2025-10-23 20:59:22,369 INFO     src.banorte_etl.load :: Añadiendo columna faltante: reparacion_de_automovil DOUBLE PRECISION
+2025-10-23 20:59:22,370 INFO     src.banorte_etl.load :: Añadiendo columna faltante: seguro_de_automovil DOUBLE PRECISION
+2025-10-23 20:59:22,371 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preescolar DOUBLE PRECISION
+2025-10-23 20:59:22,373 INFO     src.banorte_etl.load :: Añadiendo columna faltante: primaria DOUBLE PRECISION
+2025-10-23 20:59:22,374 INFO     src.banorte_etl.load :: Añadiendo columna faltante: secundaria DOUBLE PRECISION
+2025-10-23 20:59:22,375 INFO     src.banorte_etl.load :: Añadiendo columna faltante: preparatoria DOUBLE PRECISION
+2025-10-23 20:59:22,377 INFO     src.banorte_etl.load :: Añadiendo columna faltante: universidad DOUBLE PRECISION
+2025-10-23 20:59:22,378 INFO     src.banorte_etl.load :: Añadiendo columna faltante: carrera_corta DOUBLE PRECISION
+2025-10-23 20:59:22,380 INFO     src.banorte_etl.load :: Añadiendo columna faltante: ensenanza_adicional DOUBLE PRECISION
+2025-10-23 20:59:22,381 INFO     src.banorte_etl.load :: Añadiendo columna faltante: guarderias_y_estancias_infantiles DOUBLE PRECISION
+2025-10-23 20:59:22,382 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_turisticos_en_paquete DOUBLE PRECISION
+2025-10-23 20:59:22,383 INFO     src.banorte_etl.load :: Añadiendo columna faltante: hoteles DOUBLE PRECISION
+2025-10-23 20:59:22,385 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_internet DOUBLE PRECISION
+2025-10-23 20:59:22,386 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_de_internet_telefonia_y_television_de_paga DOUBLE PRECISION
+2025-10-23 20:59:22,387 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicio_de_television_de_paga DOUBLE PRECISION
+2025-10-23 20:59:22,389 INFO     src.banorte_etl.load :: Añadiendo columna faltante: streaming_de_peliculas_y_musica DOUBLE PRECISION
+2025-10-23 20:59:22,390 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_para_mascotas DOUBLE PRECISION
+2025-10-23 20:59:22,391 INFO     src.banorte_etl.load :: Añadiendo columna faltante: club_deportivo DOUBLE PRECISION
+2025-10-23 20:59:22,393 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_recreativos_y_centros_nocturnos DOUBLE PRECISION
+2025-10-23 20:59:22,440 INFO     src.banorte_etl.load :: Añadiendo columna faltante: cine DOUBLE PRECISION
+2025-10-23 20:59:22,443 INFO     src.banorte_etl.load :: Añadiendo columna faltante: museos_y_sitios_culturales DOUBLE PRECISION
+2025-10-23 20:59:22,445 INFO     src.banorte_etl.load :: Añadiendo columna faltante: paquetes_para_fiesta DOUBLE PRECISION
+2025-10-23 20:59:22,448 INFO     src.banorte_etl.load :: Añadiendo columna faltante: loncherias_fondas_torterias_y_taquerias DOUBLE PRECISION
+2025-10-23 20:59:22,450 INFO     src.banorte_etl.load :: Añadiendo columna faltante: restaurantes_y_similares DOUBLE PRECISION
+2025-10-23 20:59:22,451 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_profesionales DOUBLE PRECISION
+2025-10-23 20:59:22,453 INFO     src.banorte_etl.load :: Añadiendo columna faltante: servicios_funerarios DOUBLE PRECISION
+2025-10-23 20:59:22,655 INFO     root :: Upsert completado. Filas procesadas: 907.

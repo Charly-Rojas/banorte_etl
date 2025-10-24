@@ -1,0 +1,7 @@
+# --- Runtime dependencies ---
+pandas==2.2.3
+numpy==2.0.2
+psycopg2-binary==2.9.9
+python-dotenv==1.0.1
+# Optional: only needed if you want to run the extractor here
+playwright==1.48.0
